@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Jenis Batik Indonesia</title>
+    <style>
+        /* ======== CSS UMUM ======== */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #b4b4b4;
+            color: #f41919;
+        }
+
+        header {
+            background-color: #5c3d2e;
+            color: #eb970f;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background-color: #f9c804;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: #fff8f0;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            text-align: center;
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/b/b5/Batik_Pattern_Yogyakarta.jpg');
+            background-size: cover;
+            background-position: center;
+            color: rgb(22, 21, 21);
+            padding: 100px 20px;
+            position: relative;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+        }
+
+        .hero h2 {
+            position: relative;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            position: relative;
+            font-size: 1.2em;
+            color: #d2b48c;
+        }
+
+        .container {
+            padding: 40px 60px;
+            text-align: center;
+        }
+
+        .container h2 {
+            color: #5c3d2e;
+            border-bottom: 3px solid #8b5e3c;
+            display: inline-block;
+            margin-bottom: 30px;
+        }
+
+        .batik-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .batik-card {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .batik-card:hover {
+            transform: scale(1.05);
+        }
+
+        .batik-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .batik-card h3 {
+            margin: 15px 0 10px;
+            color: #5c3d2e;
+        }
+
+        .batik-card p {
+            padding: 0 15px 20px;
+            color: #444;
+            font-size: 0.95em;
+        }
+
+        footer {
+            background-color: #5c3d2e;
+            color: #f5e1c0;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 50px;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            .hero h2 {
+                font-size: 1.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Portofolio Jenis Batik Indonesia</h1>
+    </header>
+
+    <!-- NAVIGASI -->
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#galeri">Galeri Batik</a>
+        <a href="#tentang">Tentang</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="beranda">
+        <h2>Keindahan Batik Nusantara</h2>
+        <p style="color:#3b2a1a;">Menampilkan keindahan ragam motif batik dari berbagai daerah Indonesia, penuh makna dan budaya.</p>
+    </section>
+
+    <!-- GALERI -->
+    <section class="container" id="galeri">
+        <h2>Jenis Batik Nusantara</h2>
+        <div class="batik-gallery">
+            <div class="batik-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Batik_Mega_Mendung_Cirebon.jpg" alt="Batik Mega Mendung">
+                <h3>Batik Mega Mendung - Cirebon</h3>
+                <p>Motif awan biru yang melambangkan kesabaran dan ketenangan jiwa.</p>
+            </div>
+            <div class="batik-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Batik_Parang_Rusak.jpg" alt="Batik Parang">
+                <h3>Batik Parang - Yogyakarta</h3>
+                <p>Motif parang bermakna kekuatan, semangat pantang menyerah, dan keberanian.</p>
+            </div>
+            <div class="batik-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Batik_Pekalongan.jpg" alt="Batik Pekalongan">
+                <h3>Batik Pekalongan - Jawa Tengah</h3>
+                <p>Dikenal dengan warna cerah dan motif bunga yang lembut, mencerminkan kreativitas.</p>
+            </div>
+            <div class="batik-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Batik_Laseman.jpg" alt="Batik Lasem">
+                <h3>Batik Lasem - Rembang</h3>
+                <p>Memiliki warna merah tegas yang menggambarkan keberanian dan semangat juang.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="container" id="tentang">
+        <h2>Tentang Batik Indonesia</h2>
+        <p>Batik merupakan warisan budaya Indonesia yang telah diakui oleh UNESCO sebagai Warisan Kemanusiaan untuk Budaya Lisan dan Nonbendawi. 
+        Setiap daerah memiliki ciri khas motif, warna, dan filosofi yang berbeda, menjadikan batik sebagai simbol keragaman dan identitas bangsa.</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        &copy; 2025 Portofolio Batik Indonesia | Dibuat dengan ❤️ oleh Pecinta Budaya Nusantara
+    </footer>
+
+</body>
+</html>
